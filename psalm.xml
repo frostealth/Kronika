@@ -17,10 +17,5 @@
                 <file name="src/Kronika/ZonedDateTime.php"/>
             </errorLevel>
         </MethodSignatureMismatch>
-        <MissingImmutableAnnotation>
-            <errorLevel type="suppress">
-                <file name="src/Kronika/ZonedDateTime.php"/>
-            </errorLevel>
-        </MissingImmutableAnnotation>
     </issueHandlers>
 </psalm>

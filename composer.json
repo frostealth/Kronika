@@ -26,7 +26,7 @@
         "phpunit/phpunit": "^12.4",
         "psr/clock": "^1.0",
         "symfony/serializer": "^7.3",
-        "vimeo/psalm": "^6.13",
+        "vimeo/psalm": "^7.14",
         "yiisoft/yii2": "^2.0.53"
     },
     "autoload": {
